@@ -1,6 +1,6 @@
-## Hi there 👋
+Ciao!
 
-### 🛠️ Languages and Tools:
+###  Languages and Tools:
 <p align="left">
   <a href="https://www.php.net" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="45" height="45"/>
@@ -25,7 +25,7 @@
 </p>
 
 
-### 📊 Le mie statistiche GitHub
+###  Le mie statistiche GitHub
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=GiovanniBuzzanca&theme=tokyonight&hide_border=true" alt="Streak" />
 </p>
